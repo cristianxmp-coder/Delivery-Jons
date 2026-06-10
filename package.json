@@ -12,7 +12,9 @@
     "backend-dev": "backend\\venv\\Scripts\\python backend/manage.py runserver",
     "backend-migrate": "backend\\venv\\Scripts\\python backend/manage.py migrate",
     "backend-seed": "backend\\venv\\Scripts\\python backend/manage.py seed_initial_data",
-    "backend-create-superuser": "backend\\venv\\Scripts\\python backend/manage.py createsuperuser"
+    "backend-create-superuser": "backend\\venv\\Scripts\\python backend/manage.py createsuperuser",
+    "deploy": "npm run build && wrangler deploy",
+    "preview": "npm run build && wrangler dev"
   },
   "dependencies": {
     "@emotion/react": "11.14.0",
@@ -73,10 +75,12 @@
     "vaul": "1.1.2"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.40.1",
     "@tailwindcss/vite": "4.1.12",
     "@vitejs/plugin-react": "4.7.0",
     "tailwindcss": "4.1.12",
-    "vite": "^6.4.3"
+    "vite": "^6.4.3",
+    "wrangler": "^4.99.0"
   },
   "peerDependencies": {
     "react": "18.3.1",
