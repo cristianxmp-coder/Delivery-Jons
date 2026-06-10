@@ -1,0 +1,8 @@
+<h1>Productos para {{ role.name }}</h1>
+<ul>
+{% for p in products %}
+  <li>{{ p.name }} - {{ p.price }}</li>
+{% empty %}
+  <li>No hay productos</li>
+{% endfor %}
+</ul>

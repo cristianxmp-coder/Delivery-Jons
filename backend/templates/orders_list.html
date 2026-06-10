@@ -1,0 +1,8 @@
+<h1>Pedidos</h1>
+<ul>
+{% for o in orders %}
+  <li>{{ o.name }} - {{ o.price }} - <a href="{% url 'export_order_pdf' o.id %}">Exportar PDF</a> - <a href="{% url 'add_to_payroll' o.id %}">Agregar a nómina</a></li>
+{% empty %}
+  <li>No hay pedidos</li>
+{% endfor %}
+</ul>

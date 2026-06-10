@@ -1,0 +1,8 @@
+<h1>Nóminas</h1>
+<ul>
+{% for p in payrolls %}
+  <li>{{ p.date }} - Generada: {{ p.created_at }} - <a href="{% url 'export_payroll_pdf' p.id %}">Descargar PDF</a></li>
+{% empty %}
+  <li>No hay nóminas</li>
+{% endfor %}
+</ul>
