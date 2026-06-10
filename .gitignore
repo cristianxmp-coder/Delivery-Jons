@@ -18,3 +18,9 @@ __pycache__/
 # Django stuff
 *.log
 *.sqlite3
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
